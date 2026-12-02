@@ -5,12 +5,9 @@ import { App } from "./App";
 import "./styles/index.scss";
 
 // Wait for font to load before rendering
-new FontFace("Markazi Text", "url(/MarkaziText.ttf)")
-  .load()
-  .then((font) => {
-    font.display = "swap";
-    return document.fonts.add(font).ready;
-  })
+// Canvas text needs the font ready before first draw
+document.fonts
+  .load('700 40px "Maple Mono"')
   .catch((error) => console.error("Failed to load font.", error))
   .then(() => {
     render(<App />, document.body);

@@ -115,8 +115,8 @@ export const Game: FunctionalComponent<GameProps> = ({
           middle={game.middle}
           onClickLetter={handleLetterClick}
           className="mwyr-6"
-          middleColor="#f0da9b"
-          charColor="#dedede"
+          middleColor="#00549f"
+          charColor="#ffffff"
         />
 
         <div class="fld-row flg-4 jc-spb">

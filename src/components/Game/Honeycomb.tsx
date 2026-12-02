@@ -119,8 +119,8 @@ export const Honeycomb: FunctionalComponent<HoneycombProps> = ({
         ctx.fill(hex.path);
         ctx.textBaseline = "middle";
         ctx.textAlign = "center";
-        ctx.font = `${radius}px "Markazi Text", sans-serif`;
-        ctx.fillStyle = "#000000";
+        ctx.font = `700 ${radius * 0.8}px "Maple Mono", monospace`;
+        ctx.fillStyle = hex.color === middleColor ? "#ffffff" : "#000000";
         ctx.fillText(
           hex.character.toUpperCase(),
           hex.center[0],

@@ -1,3 +1,17 @@
+/** Fonts: Maple Mono, matching antsav.me */
+@font-face {
+  font-family: "Maple Mono";
+  src: url("/fonts/maple-mono-latin-300-normal.woff2") format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Maple Mono";
+  src: url("/fonts/maple-mono-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 /** Reset */
 * {
   box-sizing: border-box;
@@ -10,18 +24,25 @@ body {
 }
 
 html {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
+  font-family: "Maple Mono", ui-monospace, "SF Mono", monospace;
+  font-weight: 300;
+  background: #eceded; /* RWTH black 10 */
+  color: #000000;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 .ff-head {
-  font-family: "Markazi Text";
+  font-family: "Maple Mono", ui-monospace, monospace;
+  font-weight: 700;
+}
+
+.bra-1 {
+  border-radius: 24px;
 }
 
 body {
+  background: #eceded;
   display: flex;
   flex-direction: column;
   min-width: 320px;
@@ -33,6 +54,8 @@ body>main {
 
 button {
   font-size: inherit;
+  font-family: inherit;
+  font-weight: inherit;
 }
 
 // Reset
@@ -197,4 +220,9 @@ textarea:focus {
 /* Try to disable tap to zoom globally */
 * {
   touch-action: manipulation;
+}
+
+::selection {
+  color: #ffffff;
+  background: #00549f;
 }

@@ -26,7 +26,7 @@ const toData = (data: GameAndSave[]) => {
       {games.map(({ game, save, score }) => (
         <Link
           href={`/games/${game.id}`}
-          class="fld-row flg-4 jc-spb ai-ctr ce-rev-honey cb-honey-on-hover pwy-4 pwl-5 pwr-4 bwa-1 bra-1 crsr-pointer"
+          class="fld-row flg-4 jc-spb ai-ctr ce-rev-honey cb-base cb-honey-on-hover pwy-4 pwl-5 pwr-4 bwa-1 bra-1 crsr-pointer"
         >
           <span class="fld-row flg-4 ai-ctr fw-u1 fs-u5 ff-head">
             <span class="cf-rev-honey-dark">{game.middle}</span>
